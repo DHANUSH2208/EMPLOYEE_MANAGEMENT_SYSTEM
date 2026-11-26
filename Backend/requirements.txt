@@ -1,0 +1,9 @@
+bcrypt==5.0.0
+email-validator==2.4.0
+fastapi==0.163.1
+google-auth==2.62.2
+PyMySQL==1.2.4
+python-dotenv==1.2.4
+python-jose[cryptography]==3.5.0
+SQLAlchemy==2.1.9
+uvicorn==0.54.0
